@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-11-29T09:29:30.547Z",
+  "updatedAt": "2026-11-29T18:12:44.307Z",
   "games": {
     "main": {
       "name": "Main game",
@@ -34,9 +34,9 @@
         "lastLocation": ""
       },
       "2758237932": {
-        "type": 0,
-        "status": "Offline",
-        "lastLocation": ""
+        "type": 2,
+        "status": "In Game",
+        "lastLocation": "Vestige [PlayTest]"
       },
       "5571894841": {
         "type": 0,
