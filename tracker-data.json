@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-05T13:36:51.072Z",
+  "updatedAt": "2026-12-05T21:30:04.333Z",
   "games": {
     "main": {
       "name": "Main game",
@@ -34,13 +34,13 @@
         "lastLocation": ""
       },
       "2758237932": {
-        "type": 2,
-        "status": "In Game",
-        "lastLocation": "RIVALS"
+        "type": 0,
+        "status": "Offline",
+        "lastLocation": ""
       },
       "5571894841": {
-        "type": 2,
-        "status": "In Game",
+        "type": 0,
+        "status": "Offline",
         "lastLocation": ""
       },
       "9891891463": {
