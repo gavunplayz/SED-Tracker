@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-07T09:53:04.289Z",
+  "updatedAt": "2026-12-07T23:33:57.864Z",
   "games": {
     "main": {
       "name": "Main game",
@@ -34,8 +34,8 @@
         "lastLocation": ""
       },
       "2758237932": {
-        "type": 0,
-        "status": "Offline",
+        "type": 1,
+        "status": "Online",
         "lastLocation": ""
       },
       "5571894841": {
