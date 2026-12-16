@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-15T15:58:20.293Z",
+  "updatedAt": "2026-12-16T07:39:58.682Z",
   "games": {
     "main": {
       "name": "Main game",
@@ -49,7 +49,7 @@
         "lastLocation": ""
       }
     },
-    "error": "HTTP 403 from presence.roblox.com",
+    "error": "HTTP 401 from presence.roblox.com",
     "stale": true
   },
   "source": "GitHub Actions · public Roblox APIs"
