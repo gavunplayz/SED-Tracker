@@ -1,12 +1,12 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-18T22:34:59.550Z",
+  "updatedAt": "2026-12-19T01:39:59.976Z",
   "games": {
     "main": {
       "name": "Main game",
       "placeId": "16382363034",
       "universeId": "5648310493",
-      "playing": 0,
+      "playing": 1,
       "maxPlayers": 50,
       "visits": 279,
       "status": "ok",
@@ -19,7 +19,7 @@
       "universeId": "9114127459",
       "playing": 0,
       "maxPlayers": 6,
-      "visits": 189,
+      "visits": 191,
       "status": "ok",
       "stale": false,
       "error": null
