@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-20T08:23:27.245Z",
+  "updatedAt": "2026-12-20T14:43:42.105Z",
   "games": {
     "main": {
       "name": "Main game",
@@ -8,7 +8,7 @@
       "universeId": "5648310493",
       "playing": 0,
       "maxPlayers": 50,
-      "visits": 282,
+      "visits": 283,
       "status": "ok",
       "stale": false,
       "error": null
